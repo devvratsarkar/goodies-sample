@@ -94,12 +94,22 @@
     <main>
         <div class="hero" id="hero">
             <div class="slides">
-                <div class="slide on" aria-hidden="false"><img src="images/banner-qarqusha.webp"
-                        alt="Qarqusha Goodies freeze-dried snacks. Crunchy, Fruity, Natural. 100% Natural, Premium Quality, Fast Delivery, Worldwide Shipping"
-                        width="2172" height="724"></div>
-                <div class="slide" aria-hidden="true"><img src="images/banner-slide-3.webp"
-                        alt="Happiness in Every Bite. Freeze-Dried Goodness: 100% Natural, Crunchy &amp; Tasty, Long Shelf Life"
-                        width="2172" height="724"></div>
+                <div class="slide on" aria-hidden="false">
+                    <picture>
+                        <source media="(max-width:700px)" srcset="images/mobile-banner-1.webp">
+                        <img src="images/banner-qarqusha.webp"
+                            alt="Qarqusha Goodies freeze-dried snacks. Crunchy, Fruity, Natural. 100% Natural, Premium Quality, Fast Delivery, Worldwide Shipping"
+                            width="2172" height="724">
+                    </picture>
+                </div>
+                <div class="slide" aria-hidden="true">
+                    <picture>
+                        <source media="(max-width:700px)" srcset="images/mobile-banner-2.webp">
+                        <img src="images/banner-slide-3.webp"
+                            alt="Happiness in Every Bite. Freeze-Dried Goodness: 100% Natural, Crunchy &amp; Tasty, Long Shelf Life"
+                            width="2172" height="724">
+                    </picture>
+                </div>
             </div>
             <div class="dots"><button aria-label="Slide 1" class=on></button><button aria-label="Slide 2"></button>
             </div>
